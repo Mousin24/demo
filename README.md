@@ -1,2 +1,3 @@
-# demo
-this is my first git repository
+# Demo
+This is my first Git Repository
+Author - Mousin
